@@ -1,6 +1,6 @@
 # Async Race
 
-Deployment: **TBD** (add deployed URL here)  
+Deployment: **https://epam-task-gray.vercel.app**  
 Score: **400/400**
 
 ## Overview
@@ -29,13 +29,13 @@ VITE_API_BASE_URL=https://your-backend-url
 ## Checklist 400/400 pts
 
 ## 🚀 UI Deployment
-- [ ] **Deployment Platform:** Successfully deploy the UI on one of the following platforms: GitHub Pages, Netlify, Vercel, Cloudflare Pages, or a similar service.
+- [x] **Deployment Platform:** Successfully deploy the UI on one of the following platforms: GitHub Pages, Netlify, Vercel, Cloudflare Pages, or a similar service.
 
 ## ✅ Requirements to Commits and Repository
 - [ ] **Commit guidelines compliance:** Ensure that all commits follow the specified commit guidelines, thereby promoting a clear and consistent commit history. This includes using meaningful commit messages that accurately describe the changes made.
 - [x] **Checklist included in README.md:** Include the project's checklist in the README.md file. Mark all implemented features to provide a clear overview of the project's completion status.
 - [x] **Score calculation:** Use this checklist to calculate your score. Check all implemented features, then calculate your score and put it at the top of the `README.md`.
-- [ ] **UI Deployment link in README.md**: Place the link to the deployed UI at the top of the README.md file, alongside the calculated score.
+- [x] **UI Deployment link in README.md**: Place the link to the deployed UI at the top of the README.md file, alongside the calculated score.
 
 ## Basic Structure (80 points)
 - [x] **Two Views (10 points):** Implement two primary views: "Garage" and "Winners".
@@ -86,5 +86,4 @@ VITE_API_BASE_URL=https://your-backend-url
   - [ ] **Function Modularization** Code should be organized into small, clearly named functions with specific purposes. Common functions moved to helper. Each function should not exceed 40 lines.
   - [ ] **Code Duplication and Magic Numbers** Minimize code duplication and maintain readability by avoiding the use of magic numbers or strings throughout the codebase.
   - [ ] **Readability** Clear, readable code. Understandable names of variables, functions, modules
-  - [ ] **Extra features** Example: Custom hooks, Portals, React Router
-# epam_task
+- [ ] **Extra features** Example: Custom hooks, Portals, React Router
