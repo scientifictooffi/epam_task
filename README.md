@@ -87,3 +87,4 @@ VITE_API_BASE_URL=https://your-backend-url
   - [ ] **Code Duplication and Magic Numbers** Minimize code duplication and maintain readability by avoiding the use of magic numbers or strings throughout the codebase.
   - [ ] **Readability** Clear, readable code. Understandable names of variables, functions, modules
   - [ ] **Extra features** Example: Custom hooks, Portals, React Router
+# epam_task
